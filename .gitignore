@@ -1,0 +1,9 @@
+eeg_data/
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.ipynb_checkpoints/
+node_modules/
